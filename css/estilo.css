@@ -1,0 +1,116 @@
+/* ===============================
+   RESET Y CONFIGURACIÓN GENERAL
+================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Modelo de caja */
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0fdf4; /* Verde muy claro */
+    color: #064e3b;
+}
+
+/* ===============================
+   HEADER
+================================== */
+
+.header {
+    background-color: #065f46; /* Verde oscuro */
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Selector descendente */
+.header nav ul {
+    list-style: none;
+    margin-top: 10px;
+}
+
+/* Selector hijo directo */
+.menu > li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+/* Enlaces */
+.menu a {
+    text-decoration: none;
+    color: #d1fae5;
+    font-weight: bold;
+}
+
+/* Pseudoclase */
+.menu a:hover {
+    color: #34d399;
+}
+
+/* ===============================
+   GRID LAYOUT (TEMPLATE)
+================================== */
+
+.contenedor {
+    display: grid;
+    grid-template-columns: 2fr 1fr; /* Template */
+    gap: 20px;
+    padding: 40px;
+}
+
+/* ===============================
+   TARJETAS (BOX MODEL)
+================================== */
+
+.card {
+    background-color: white;
+    padding: 25px; /* Padding */
+    border: 2px solid #10b981; /* Border */
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Clase adicional */
+.principal {
+    border-left: 6px solid #065f46;
+}
+
+/* Botón */
+.btn {
+    margin-top: 15px; /* Margin */
+    padding: 10px 20px;
+    border: none;
+    background-color: #10b981;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* Pseudoclase hover */
+.btn:hover {
+    background-color: #047857;
+}
+
+/* ===============================
+   SIDEBAR
+================================== */
+
+.sidebar {
+    background-color: #d1fae5;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* ===============================
+   FOOTER (POSICIONAMIENTO)
+================================== */
+
+.footer {
+    position: relative; /* Posicionamiento */
+    text-align: center;
+    background-color: #065f46;
+    color: white;
+    padding: 15px;
+}
